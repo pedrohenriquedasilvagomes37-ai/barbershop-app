@@ -1,0 +1,297 @@
+.busca-page {
+  min-height: 90vh;
+}
+
+/* HERO */
+.busca-hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 3rem 2rem;
+  text-align: center;
+  color: #fff;
+}
+
+.busca-hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.7rem;
+}
+
+.busca-hero p {
+  color: #aaa;
+  margin-bottom: 2rem;
+  font-size: 1rem;
+}
+
+.busca-inputs {
+  display: flex;
+  gap: 1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.busca-input-wrapper {
+  flex: 1;
+  min-width: 200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.busca-input-icon {
+  position: absolute;
+  left: 14px;
+  font-size: 1rem;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.busca-input,
+.busca-select {
+  width: 100%;
+  padding: 14px 14px 14px 42px;
+  border: 2px solid rgba(255,255,255,0.1);
+  border-radius: 12px;
+  font-size: 0.95rem;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  transition: all 0.3s;
+  appearance: none;
+}
+
+.busca-input:focus,
+.busca-select:focus {
+  outline: none;
+  border-color: #e94560;
+  background: rgba(255,255,255,0.12);
+}
+
+.busca-input::placeholder {
+  color: rgba(255,255,255,0.4);
+}
+
+.busca-select option {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+.busca-clear {
+  position: absolute;
+  right: 12px;
+  background: rgba(255,255,255,0.15);
+  border: none;
+  color: #aaa;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 0.75rem;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.busca-clear:hover {
+  background: rgba(255,255,255,0.3);
+  color: #fff;
+}
+
+/* CONTAINER */
+.busca-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.busca-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.busca-count {
+  color: var(--text2, #666);
+  font-size: 0.9rem;
+}
+
+.busca-limpar {
+  background: transparent;
+  border: 1px solid var(--primary, #e94560);
+  color: var(--primary, #e94560);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.busca-limpar:hover {
+  background: var(--primary, #e94560);
+  color: #fff;
+}
+
+/* LOADING */
+.busca-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem;
+  gap: 1rem;
+  color: var(--text3, #aaa);
+}
+
+/* VAZIO */
+.busca-vazio {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--text3, #aaa);
+}
+
+.busca-vazio span {
+  font-size: 4rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.busca-vazio p {
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+}
+
+.busca-vazio button {
+  background: var(--primary, #e94560);
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s;
+}
+
+/* GRID */
+.barbearias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+/* CARD */
+.barbearia-card {
+  background: var(--card-bg, #fff);
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 3px 15px var(--shadow, rgba(0,0,0,0.08));
+  border: 1px solid var(--border, #f0f0f0);
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.barbearia-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px var(--shadow, rgba(0,0,0,0.12));
+}
+
+.barbearia-card-header {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.barbearia-avatar {
+  width: 55px;
+  height: 55px;
+  background: linear-gradient(135deg, #e94560, #c73652);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.barbearia-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.barbearia-card-info {
+  flex: 1;
+}
+
+.barbearia-card-info h3 {
+  color: var(--text, #1a1a2e);
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.barbearia-cidade,
+.barbearia-endereco {
+  display: block;
+  color: var(--text3, #888);
+  font-size: 0.82rem;
+  margin-top: 0.15rem;
+}
+
+.barbearia-card-detalhes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.barbearia-detalhe {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text2, #555);
+}
+
+.barbearia-whatsapp {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 10px;
+  background: #25d366;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.barbearia-whatsapp:hover {
+  background: #128c7e;
+  transform: scale(1.02);
+}
+
+.barbearia-agendar-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #e94560, #c73652);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.barbearia-agendar-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(233,69,96,0.3);
+}
+
+@media (max-width: 600px) {
+  .busca-hero h1 { font-size: 1.6rem; }
+  .busca-inputs { flex-direction: column; }
+  .barbearias-grid { grid-template-columns: 1fr; }
+}

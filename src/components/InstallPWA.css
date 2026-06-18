@@ -1,0 +1,96 @@
+.pwa-banner {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #fff;
+  border-radius: 15px;
+  padding: 1rem 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  z-index: 9999;
+  animation: slideUp 0.4s ease;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.pwa-banner-content {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.pwa-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.pwa-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.pwa-text strong {
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.pwa-text span {
+  font-size: 0.8rem;
+  color: #aaa;
+}
+
+.pwa-btns {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.pwa-btn-instalar {
+  background: #e94560;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.pwa-btn-instalar:hover {
+  background: #c73652;
+  transform: scale(1.05);
+}
+
+.pwa-btn-fechar {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  color: #aaa;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pwa-btn-fechar:hover {
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+}

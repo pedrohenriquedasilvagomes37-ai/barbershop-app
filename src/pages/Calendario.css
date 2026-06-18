@@ -1,0 +1,377 @@
+.calendario-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.calendario-page h1 {
+  color: var(--text, #1a1a2e);
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+/* LEGENDA */
+.calendario-legenda {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.legenda-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text2, #666);
+}
+
+.legenda-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.legenda-dot.pendente { background: #f59f00; }
+.legenda-dot.confirmado { background: #2f9e44; }
+.legenda-dot.concluido { background: #1971c2; }
+
+/* LAYOUT */
+.calendario-layout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* CALENDÁRIO */
+.calendario-wrapper {
+  background: var(--card-bg, #fff);
+  border-radius: 15px;
+  padding: 1rem;
+  box-shadow: 0 2px 10px var(--shadow, rgba(0,0,0,0.08));
+  border: 1px solid var(--border, #f0f0f0);
+}
+
+/* REACT-CALENDAR CUSTOMIZADO */
+.react-calendar {
+  border: none !important;
+  background: transparent !important;
+  font-family: inherit !important;
+  width: 340px !important;
+}
+
+.react-calendar__navigation button {
+  color: var(--text, #1a1a2e) !important;
+  font-size: 1rem !important;
+  min-width: 44px !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+  transition: background 0.2s !important;
+}
+
+.react-calendar__navigation button:hover {
+  background: var(--bg3, #f5f5f5) !important;
+}
+
+.react-calendar__month-view__weekdays {
+  text-align: center !important;
+}
+
+.react-calendar__month-view__weekdays__weekday abbr {
+  color: var(--text3, #888) !important;
+  text-decoration: none !important;
+  font-size: 0.82rem !important;
+}
+
+.react-calendar__tile {
+  position: relative !important;
+  padding: 0.6em 0.4em !important;
+  color: var(--text, #333) !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+  transition: all 0.2s !important;
+  font-size: 0.88rem !important;
+}
+
+.react-calendar__tile:hover {
+  background: var(--bg3, #f0f0f0) !important;
+}
+
+.react-calendar__tile--active {
+  background: var(--primary, #e94560) !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+}
+
+.react-calendar__tile--active:hover {
+  background: var(--primary-dark, #c73652) !important;
+}
+
+.react-calendar__tile--now {
+  background: rgba(233,69,96,0.1) !important;
+  font-weight: bold !important;
+}
+
+/* CLASSES CUSTOMIZADAS */
+.dia-pendente {
+  background: rgba(245,159,0,0.15) !important;
+}
+
+.dia-confirmado {
+  background: rgba(47,158,68,0.15) !important;
+}
+
+.dia-com-agendamentos {
+  background: rgba(25,113,194,0.1) !important;
+}
+
+/* BADGE */
+.tile-badge {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  background: var(--primary, #e94560);
+  color: #fff;
+  font-size: 0.6rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  line-height: 1;
+}
+
+/* DETALHES */
+.calendario-detalhes {
+  background: var(--card-bg, #fff);
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 10px var(--shadow, rgba(0,0,0,0.08));
+  border: 1px solid var(--border, #f0f0f0);
+  min-height: 400px;
+}
+
+.detalhes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--border, #f0f0f0);
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.detalhes-header h3 {
+  color: var(--text, #1a1a2e);
+  font-size: 1rem;
+  text-transform: capitalize;
+}
+
+.detalhes-count {
+  background: var(--primary, #e94560);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.detalhes-vazio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  color: var(--text3, #aaa);
+  text-align: center;
+}
+
+.detalhes-vazio span {
+  font-size: 3rem;
+  margin-bottom: 0.8rem;
+}
+
+.detalhes-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+/* ITEM */
+.detalhe-item {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 10px;
+  border-left: 4px solid #ddd;
+  background: var(--bg3, #fafafa);
+  align-items: flex-start;
+  transition: all 0.2s;
+}
+
+.detalhe-item:hover {
+  box-shadow: 0 2px 8px var(--shadow, rgba(0,0,0,0.08));
+}
+
+.detalhe-item.status-pendente { border-left-color: #f59f00; }
+.detalhe-item.status-confirmado { border-left-color: #2f9e44; }
+.detalhe-item.status-cancelado { border-left-color: #e03131; opacity: 0.6; }
+.detalhe-item.status-concluido { border-left-color: #1971c2; }
+
+.detalhe-horario {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: var(--text, #1a1a2e);
+  min-width: 55px;
+  text-align: center;
+}
+
+.detalhe-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.detalhe-cliente {
+  display: flex;
+  flex-direction: column;
+}
+
+.detalhe-cliente strong {
+  color: var(--text, #1a1a2e);
+  font-size: 0.95rem;
+}
+
+.detalhe-cliente span {
+  color: var(--text3, #888);
+  font-size: 0.8rem;
+}
+
+.detalhe-servico {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.detalhe-servico span {
+  font-size: 0.82rem;
+  color: var(--text2, #666);
+}
+
+.detalhe-preco {
+  color: var(--primary, #e94560) !important;
+  font-weight: bold !important;
+}
+
+.detalhe-status {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 15px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.status-pendente { background: #fff3cd; color: #856404; }
+.status-confirmado { background: #d4edda; color: #155724; }
+.status-cancelado { background: #f8d7da; color: #721c24; }
+.status-concluido { background: #cce5ff; color: #004085; }
+
+.detalhe-acoes {
+  display: flex;
+  gap: 0.3rem;
+}
+
+.acao-btn {
+  width: 30px;
+  height: 30px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: transform 0.2s;
+}
+
+.acao-btn:hover { transform: scale(1.1); }
+.acao-btn.confirmar { background: #d4edda; }
+.acao-btn.cancelar { background: #f8d7da; }
+.acao-btn.concluir { background: #cce5ff; }
+
+/* DARK MODE */
+[data-theme="dark"] .react-calendar__tile {
+  color: #e0e0e0 !important;
+}
+
+[data-theme="dark"] .react-calendar__navigation button {
+  color: #e0e0e0 !important;
+}
+
+[data-theme="dark"] .react-calendar__month-view__weekdays__weekday abbr {
+  color: #666 !important;
+}
+
+[data-theme="dark"] .react-calendar__tile--now {
+  background: rgba(233,69,96,0.2) !important;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .calendario-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .react-calendar {
+    width: 100% !important;
+  }
+
+  .calendario-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 500px) {
+  .detalhe-item {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .detalhe-status {
+    flex-direction: row;
+    align-items: center;
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+.realtime-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #00c853, #00e676);
+  color: #fff;
+  font-size: 0.7rem;
+  padding: 3px 10px;
+  border-radius: 12px;
+  margin-left: 0.5rem;
+  font-weight: 600;
+  vertical-align: middle;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
